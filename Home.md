@@ -153,8 +153,6 @@ Avec pour contenu du bloc `contenu`
 {{ realisation.description }}
 ```
 
-Ajoutez l'affichage de la `description` :  
-
 Testez avec votre URL Ex. : https://cours-o-revollat-2.c9.io/realisation/5
 
 * Dans le template d'une ralisation, ajoutez l'affichage des les champs `lien_image` (avec une balise <img/>) et `lien_realisation` (avec une balise <a>)

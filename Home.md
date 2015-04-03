@@ -66,3 +66,44 @@ Ex.:
 * Affichez les éléments dans la vue  
 
 à l'aide de la boucle for de twig (cf. doc. http://twig.sensiolabs.org/doc/tags/for.html)
+
+* Ajoutez la classe suivante dans `src/Lpimash/Model/Realisation.php` :  
+
+```php
+<?php
+namespace Lpimash\Model;
+
+class Realisation {
+    
+    protected $db;
+
+    public function __construct(\Doctrine\DBAL\Connection $db){
+        $this->db = $db;
+    }
+    
+    public function getRealisations(){
+        return $this->db->fetchAll('SELECT * FROM realisations');
+    }
+    
+}
+```
+
+Dans src/app.php ajoutez :  
+
+```php
+$app['realisation'] = function ($app) {
+    return new Lpimash\Model\Realisation($app['db']);
+};
+```
+
+* Modifiez la route `realisations` pour lister les réalisations : 
+
+Dans le contrôleur :  
+
+```twig
+<ul>
+{% for realisation in realisations %}
+    <li>{{ realisation.description }}</li>
+{% endfor %}
+</ul>
+```

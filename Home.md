@@ -147,4 +147,26 @@ return $app['twig']->render('pages/realisation.html.twig', array('realisation' =
 
 * Créez le template correspondant (i.e. `pages/realisation.html.twig`)
 
-Ajoutez le l'affichage de la `description` :  
+Avec pour contenu du bloc `contenu` 
+
+```twig
+{{ realisation.description }}
+```
+
+Ajoutez l'affichage de la `description` :  
+
+Testez avec votre URL Ex. : https://cours-o-revollat-2.c9.io/realisation/5
+
+* Dans le template d'une ralisation, ajoutez l'affichage des les champs `lien_image` (avec une balise <img/>) et `lien_realisation` (avec une balise <a>)
+
+* Last but not least 
+
+Dans le template qui liste les réalisations (`pages/realisations.html.twig`) ajouter dans la boucle un lien vers chaque réalisation :  
+
+```twig
+    {% for realisation in realisations %}
+        <li><a href="{{ path('realisation', {id: ?????Qu'est ce qu'on met là?????}) }}">{{ realisation.description }}</a></li>
+        
+    {% endfor %}
+```
+

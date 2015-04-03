@@ -186,7 +186,7 @@ Avec pour contenu du bloc `contenu`
 
 Testez avec votre URL Ex. : https://cours-o-revollat-2.c9.io/realisation/5 (remplacer avec VOTRE nom de domaine)
 
-* Dans le template d'une réalisation, ajoutez l'affichage des champs `lien_image` (avec une balise <img/>) et `lien_realisation` (avec une balise <a>)
+* Dans le template d'une réalisation, ajoutez l'affichage des champs `lien_image` (avec une balise `<img/>`) et `lien_realisation` (avec une balise `<a>`)
 
 * Last but not least 
 

@@ -1,4 +1,3 @@
-
 ```
            __            __
          /`_ \          / _`\
@@ -30,6 +29,8 @@
    \_(_(,'`                `'.)_)_/
 
 ```
+
+![prog](http://imgs.xkcd.com/comics/ballmer_peak.png)
 
 Pour nettoyer les fichiers modifiés/ajoutés et etre au dernier commit sur la branche `master`, dans la ligne de commande executez :  
 
@@ -198,3 +199,4 @@ Dans le template qui liste les réalisations (`pages/realisations.html.twig`) aj
     {% endfor %}
 ```
 
+![real](http://imgs.xkcd.com/comics/real_programmers.png)

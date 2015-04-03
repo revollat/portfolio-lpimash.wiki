@@ -1,5 +1,37 @@
 # Todo
 
+```
+           __            __
+         /`_ \          / _`\
+         |':\ \        / /:'|
+          \':\ \      / /:'/
+           \':\ \    / /:'/
+            \':\ \  / /:'/
+             \ `\ \/ /` /
+              >        <
+             /          \
+           .'            '.
+          /     0 __ 0     \
+         >|   _   \/   _   |<
+           \   \      /   /
+            '._ '----' _.'
+           /`  '. __ .'  `\
+          |     |-. `|     |
+         _\_(_(_/  \/\_)_)_/_
+        / ` /\__/`\__/`\_\ ` \
+       |   /    ()       (\   |
+       |  ; (),    , () ,  ;  |
+        ; |  /^\  /^\  /^\ | ;
+         \|\/   \/   \/   \|/
+          |  /`\  /`\  /`\ |
+          ;\/   \/   \/ ()\;
+          _\  ()          /_
+     _.-'`  '._   ()   _.'  `'-._
+   /`      .'` ``""""`` `'.      `\
+   \_(_(,'`                `'.)_)_/
+
+```
+
 Pour nettoyer les fichiers modifiés/ajoutés et etre au dernier commit sur la branche `master`, dans la ligne de commande executez :  
 
 `git reset --hard && git clean -fd && git checkout master`  

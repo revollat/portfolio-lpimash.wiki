@@ -4,6 +4,12 @@ Pour nettoyer les fichiers modifiés/ajoutés et etre au dernier commit sur la b
 
 `git reset --hard && git clean -fd && git checkout master`  
 
+Ajoutez un slash '/' devant les assets css :  
+
+```html
+<link rel="stylesheet" href="/css/pure-min.css">
+```
+
 Pensez aussi à modifier host et user dans src/app.php :  
 
 ```php
@@ -124,3 +130,21 @@ $app->get('/realisation/{id}', function ($id) use ($app) {
 })->bind('realisation');
 ```
 
+* Ajoutez la méthode suivante dans la classe `Realisation` 
+
+```php
+public function getRealisation($id){
+    return $this->db->executeQuery("SELECT * FROM realisations WHERE id_realisation = ?", array($id))->fetch();
+}
+```
+
+Dans la route `realisation` ajoutez  
+
+```php
+$realisation = $app['realisation']->getRealisation($id);
+return $app['twig']->render('pages/realisation.html.twig', array('realisation' => $realisation));
+```
+
+* Créez le template correspondant (i.e. `pages/realisation.html.twig`)
+
+Ajoutez le l'affichage de la `description` :  

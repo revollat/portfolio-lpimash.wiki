@@ -165,7 +165,7 @@ Dans le template qui liste les réalisations (`pages/realisations.html.twig`) aj
 
 ```twig
     {% for realisation in realisations %}
-        <li><a href="{{ path('realisation', {id: ?????Qu'est ce qu'on met là?????}) }}">{{ realisation.description }}</a></li>
+        <li><a href="{{ path('realisation', {id: ????????Guess what????????}) }}">{{ realisation.description }}</a></li>
         
     {% endfor %}
 ```

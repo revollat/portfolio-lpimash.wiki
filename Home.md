@@ -2,11 +2,37 @@
 
 Pour nettoyer les fichiers modifiés/ajoutés et etre au dernier commit sur la branche `master`, dans la ligne de commande executez :  
 
-`git reset --hard && git clean -fd && git checkout master`
+`git reset --hard && git clean -fd && git checkout master`  
 
-1. Modifiez le contenu de la page cv cf. template `pages/cv.html.twig`, ajoutez un "lorem ipsum" ou n'importe quel contenu text/html dans le block `contenu`
+Pensez aussi à modifier host et user dans src/app.php :  
 
-2.  Ajoutez une route "/goodies" à votre application
+```php
+// Doctrine 
+$app->register(new Silex\Provider\DoctrineServiceProvider(), array(
+    'db.options' => array(
+        'driver' => 'pdo_mysql',
+        'host' => 'XXXXXXXXXXXXXXXXXXXXXX',
+        'dbname' => 'c9',
+        'port'     => 3306,
+        'user' => 'XXXXXXXXXXXXXXXXXXXXXX',
+        'charset' => 'utf8'
+    ),
+));
+```
+
+pour le host faites en ligne de commande `mysql-ctl cli` puis :  
+```sql
+SHOW VARIABLES WHERE Variable_name = 'hostname';
+```
+
+Utilisez la valeur de `hostname` et faites `exit` pur revenir à la ligne de commande
+
+
+***
+
+* Modifiez le contenu de la page cv cf. template `pages/cv.html.twig`, ajoutez un "lorem ipsum" ou n'importe quel contenu text/html dans le block `contenu`
+
+* Ajoutez une route "/goodies" à votre application
 
 Dans `src/routes.php`, dupliquez le code du "contrôleur" de la page CV :  
 
@@ -19,9 +45,10 @@ $app->get('/mon-cv', function () use ($app) {
 Changez la route `/mon-cv` en `/goodies`  
 
 Créez le template `pages/goodies.html.twig` en s'inspirant de `pages/cv.html.twig` (n'oubliez pas de changer le nom du template et le "binding" (i.e. `->bind('cv')`) dans le contrôleur que vous venez de créer.  
-Mettez le contenu que vous voulez dans le template 'pages/goodies.html.twig'
+Mettez le contenu que vous voulez dans le template `pages/goodies.html.twig`  
 
-3. Passez un tableau à la vue
+
+* Passez un tableau à la vue  
 
 Dans le contrôleur que vous avez créer, ajoutez un tableau que vous passez en paramètre à la "vue"  
 
@@ -34,9 +61,8 @@ Ex.:
         "what else ?"
     ];
 ```
+ 
 
-4. affichez les éléments dans la vue
+* Affichez les éléments dans la vue  
 
 à l'aide de la boucle for de twig (cf. doc. http://twig.sensiolabs.org/doc/tags/for.html)
-
-

@@ -199,4 +199,6 @@ Dans le template qui liste les réalisations (`pages/realisations.html.twig`) aj
     {% endfor %}
 ```
 
+* Question bonus : que sont les Opcodes PHP ? (explications en moins de 140 caractères)
+
 ![real](http://imgs.xkcd.com/comics/real_programmers.png)

@@ -100,6 +100,12 @@ $app['realisation'] = function ($app) {
 
 Dans le contrôleur :  
 
+```php
+$realisations = $app['realisation']->getRealisations();
+```
+
+Passez cette variable à la vue et affichez la, Ex. :  
+
 ```twig
 <ul>
 {% for realisation in realisations %}
@@ -107,3 +113,14 @@ Dans le contrôleur :
 {% endfor %}
 </ul>
 ```
+
+* Faire une route pour une réalisation  
+
+Ajoutez la route  
+
+```php
+$app->get('/realisation/{id}', function ($id) use ($app) {
+     
+})->bind('realisation');
+```
+
